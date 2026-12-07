@@ -20,7 +20,9 @@ export const afiliados = {
   mlModelo: 'https://lista.mercadolivre.com.br/{termo}',
   shopeeModelo: 'https://shopee.com.br/search?keyword={termo}',
   aviso:
-    'Esta página contém links de parceria. Se você contratar ou comprar por eles, podemos receber uma comissão, sem custo extra para você.'
+    'Esta página contém links de parceria. Se você contratar ou comprar por eles, podemos receber uma comissão, sem custo extra para você.',
+  // Declaração exigida pelo Acordo Operacional do Programa de Associados Amazon.
+  avisoAmazon: 'Como associado da Amazon, ganho comissões de compras qualificadas.'
 };
 
 export const categorias = {
