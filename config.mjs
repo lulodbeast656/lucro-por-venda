@@ -18,7 +18,7 @@ export const site = {
 };
 
 export const afiliados = {
-  amazonTag: '',
+  amazonTag: 'lulodbeast656-20',
   mlModelo: 'https://lista.mercadolivre.com.br/{termo}',
   shopeeModelo: 'https://shopee.com.br/search?keyword={termo}',
   aviso:
