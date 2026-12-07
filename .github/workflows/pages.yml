@@ -15,7 +15,7 @@ on:
   push:
     branches: [main]
   schedule:
-    # Atualiza os dados do IBGE e republica todo mês, dia 12 às 6h (UTC).
+    # Republica todo mês, dia 12 às 6h (UTC), para manter o site no ar e revisável.
     - cron: '0 6 12 * *'
   workflow_dispatch:
 
@@ -43,9 +43,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-
-      - name: Atualizar dados do SINAPI/IBGE
-        run: node scripts/sinapi.mjs
 
       - name: Gerar o site
         run: node build.mjs
