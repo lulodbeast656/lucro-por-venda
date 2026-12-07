@@ -10,6 +10,8 @@ export const site = {
   email: 'contato@lucroporvenda.com.br',
   // Token do Google Search Console (método "tag HTML").
   googleVerificacao: process.env.GOOGLE_VERIFICACAO || '',
+  // ID de editor do Google AdSense (formato ca-pub-0000000000000000).
+  adsenseId: process.env.ADSENSE_ID || '',
   ano: 2026,
   // Data em que as tabelas de taxas foram conferidas. Atualize quando revisar.
   taxasConferidasEm: '06/12/2026'
