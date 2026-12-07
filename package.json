@@ -1,0 +1,14 @@
+{
+  "name": "lucro-por-venda",
+  "version": "1.0.0",
+  "private": true,
+  "license": "UNLICENSED",
+  "description": "Site de calculadoras para quem vende em marketplace.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node build.mjs",
+    "servir": "node scripts/servir.mjs",
+    "teste": "node scripts/testar.mjs"
+  }
+}
